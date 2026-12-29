@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "de.kryptance.buildclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GuiMixin", "GameRendererMixin",
+    "KeyboardHandlerMixin", "MouseHandlerMixin",
+    "MinecraftMixin", "PlayerTabOverlayAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

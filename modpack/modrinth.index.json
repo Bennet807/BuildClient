@@ -1,0 +1,223 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "0.1.0",
+  "name": "Build Client",
+  "summary": "Build Client with all the mods it can control, for building and filming in Minecraft 1.21.11.",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.141.5+1.21.11.jar",
+      "hashes": {
+        "sha1": "f56956fc14c6e1af380e80fce7e9cfd4db050eef",
+        "sha512": "66f9ac506a269fbd3738dd22a21ca8995d3a56b97ee1514392ab8058abb6187851a5ac51dbffd71744ba0c904dfea65497593b5e357f30ac266c01f4b9b323ee"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/zGF3drOQ/fabric-api-0.141.5%2B1.21.11.jar"
+      ],
+      "fileSize": 2425434
+    },
+    {
+      "path": "mods/malilib-fabric-1.21.11-0.27.16.jar",
+      "hashes": {
+        "sha1": "fc6930259e301a878f35576ecf55a770be0b4089",
+        "sha512": "a4cb460bfaf7eba4c0ad860216bed4cb96067ff53c064a0815fad35025e016608c695f60eec8b02544998394b7ad838a315c803bce5ddccadd7b7ee682f7416e"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/GcWjdA9I/versions/oaU4Ys3J/malilib-fabric-1.21.11-0.27.16.jar"
+      ],
+      "fileSize": 2080247
+    },
+    {
+      "path": "mods/litematica-fabric-1.21.11-0.26.12.jar",
+      "hashes": {
+        "sha1": "f8280b7f0e4cd3bfcc0270f96b7b5e87f4759292",
+        "sha512": "45c1541485da5b2068772cab16129a99c233fdfe96d110629ec47c579c85cf6d71bb506d2e6254ac65f306d64d0e83eac2591148d7fcfa77a2c05bcb97da8ad2"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/bEpr0Arc/versions/b3dJnV8d/litematica-fabric-1.21.11-0.26.12.jar"
+      ],
+      "fileSize": 1908188
+    },
+    {
+      "path": "mods/minihud-fabric-1.21.11-0.38.13.jar",
+      "hashes": {
+        "sha1": "5ca9b53dc9c836b7135fa44e60558c2491846c21",
+        "sha512": "8e0c0f5c65d7c8c91386ca6461891f11c628d39253d74d48c7034e5462d2af57cc13da791ef04ce11864acaebbe10584be1d7ed7187d8114ca1ff234cb1bfd3d"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/UMxybHE8/versions/JJwjAw45/minihud-fabric-1.21.11-0.38.13.jar"
+      ],
+      "fileSize": 916134
+    },
+    {
+      "path": "mods/tweakeroo-fabric-1.21.11-0.27.11.jar",
+      "hashes": {
+        "sha1": "f555a3b5e4b4964567dc519aa7747a35f474f5ca",
+        "sha512": "64c009de2b70904ac7aa392631356873fa9dbbb9b6297791014a2b908e328ce36b3a31cb7a1fa76edd3255c7a18386dd5396a77009e95779db8e4858e613ba24"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/t5wuYk45/versions/sAqSV6NT/tweakeroo-fabric-1.21.11-0.27.11.jar"
+      ],
+      "fileSize": 669930
+    },
+    {
+      "path": "mods/replaymod-1.21.11-2.6.25.jar",
+      "hashes": {
+        "sha1": "84b694c231319c930a8ecd0af4fd19c1e2b63279",
+        "sha512": "c86080f60e579c6404d0c7350e18de6c78bbb23454150d991fa96ccfcd7f3f6b3124b056e132a49e5d0b48c305e06715537ccc82fcbd44fcab7256894ba21e9b"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Nv2fQJo5/versions/lrnVIO9F/replaymod-1.21.11-2.6.25.jar"
+      ],
+      "fileSize": 15173103
+    },
+    {
+      "path": "mods/freecam-fabric-1.4.0+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "8ef063ed6259642a8f4901ce6d820c6b260eb8e6",
+        "sha512": "bcca029a330d02a6ea85ff15fff5af9eae2c525cf37cf13abdb4c3a4a0d204e84ebe3068729bba126424a376f096a6419a8c64f6d710ddede8ab6523a72391b7"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XeEZ3fK2/versions/zjfNOY3S/freecam-fabric-1.4.0%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 1142473
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.7+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "e8865210ba9a926fc206ab9e73f9d4988a81ff69",
+        "sha512": "d7f035d6112eaac92cf0f11e4426db631fca5a7115dd355c2126efee4255b648a0102552bbf7b22a7eae9203d08f8740435842bfddcd94e2434f51b57ee9c641"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/UddlN6L4/sodium-fabric-0.8.7%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 1870358
+    },
+    {
+      "path": "mods/iris-fabric-1.10.7+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "aae8567bd9ea397d50aff1d0b680a82ffe67040c",
+        "sha512": "b009a07ecbdf3eb510b4acacbb435e058406ddbabcc4f1a5efeacad154cd26777474dcf4a2b5a3a92644b150f047977ada5687a9d9172132fbe6d3d036961b7e"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/fDpuVzVr/iris-fabric-1.10.7%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 2807547
+    },
+    {
+      "path": "mods/fabrishot-1.16.4.jar",
+      "hashes": {
+        "sha1": "e1fe184321dd305e7935f146637381bd63a29891",
+        "sha512": "6a79beda99f68895187dccaf8630107eb5db768f68ff5930b6ea46726be6c7ca9128a5540514b1ff76de793a2863c98ea654aea04f7d4468a5432c600f8a3b06"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/3qsfQtE9/versions/GLPR7u6l/fabrishot-1.16.4.jar"
+      ],
+      "fileSize": 49098
+    },
+    {
+      "path": "mods/lithium-fabric-0.21.4+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+        "sha512": "f14a5c3d2fad786347ca25083f902139694f618b7c103947f2fd067a7c5ee88a63e1ef8926f7d693ea79ed7d00f57317bae77ef9c2d630bf5ed01ac97a752b94"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 900462
+    },
+    {
+      "path": "mods/ferritecore-8.2.0-fabric.jar",
+      "hashes": {
+        "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
+        "sha512": "3210926a82eb32efd9bcebabe2f6c053daf5c4337eebc6d5bacba96d283510afbde646e7e195751de795ec70a2ea44fef77cb54bf22c8e57bb832d6217418869"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
+      ],
+      "fileSize": 80138
+    },
+    {
+      "path": "mods/reimagined-intro-fabric-1.21.11-4.0.0.jar",
+      "hashes": {
+        "sha1": "8a7503ede9de6ef488c64470d2faefd77f5aee00",
+        "sha512": "71752eba9ae522bcad706fe0d0bda8a9c8f22265e9f6fb8bfd14585ec457db0c5cff4aa78498762f92b17f31c1f25559c2e154ab68bf0c99d5eebc4174f8c5a7"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/BsnF5g7E/versions/ot64jWoj/reimagined-intro-fabric-1.21.11-4.0.0.jar"
+      ],
+      "fileSize": 106286820
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "hashes": {
+        "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab",
+        "sha512": "754f88b030fc26a6284bc7fdede886af494b227a67e716ce89c8ec5a185f8ad33d0aeac573245c5e39621ac5b24b4778d50ce566647135c2f1b2f63643901c69"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip"
+      ],
+      "fileSize": 1243081
+    }
+  ],
+  "dependencies": {
+    "minecraft": "1.21.11",
+    "fabric-loader": "0.19.3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "buildclient",
+  "version": "${version}",
+  "name": "Build Client",
+  "description": "One window for building tools, your installed mods and the player list.",
+  "authors": ["Kryptance"],
+  "license": "GPL-3.0-or-later",
+  "environment": "client",
+  "entrypoints": { "client": ["de.kryptance.buildclient.BuildClient"] },
+  "mixins": ["buildclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "litematica": "*", "malilib": "*", "minihud": "*", "tweakeroo": "*", "replaymod": "*", "freecam": "*", "iris": "*" }
+}

@@ -1,0 +1,97 @@
+plugins {
+    // 1.21.11 is obfuscated, so it needs the remapping variant of Loom.
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = project.mod_version
+group = 'de.kryptance'
+base { archivesName = 'buildclient' }
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // Copies of the mods this client controls. Compile only: they are not bundled.
+    modCompileOnly fileTree(dir: 'libs', include: '*.jar')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 21
+}
+
+// ---- automatic test in a separate game, with the real mods and the real Java version ----
+
+sourceSets {
+    gametest {
+        compileClasspath += main.compileClasspath + main.output
+    }
+}
+loom.createRemapConfigurations(sourceSets.gametest)
+
+dependencies {
+    modGametestImplementation fabricApi.module('fabric-client-gametest-api-v1', project.fabric_version)
+    productionRuntimeMods "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    productionRuntimeMods fabricApi.module('fabric-client-gametest-api-v1', project.fabric_version)
+    productionRuntimeMods fileTree(dir: 'libs', include: '*.jar')
+}
+
+tasks.register('gametestJar', Jar) {
+    from sourceSets.gametest.output
+    archiveClassifier = 'gametest-dev'
+    destinationDirectory = layout.buildDirectory.dir('devlibs')
+}
+
+tasks.register('remapGametestJar', net.fabricmc.loom.task.RemapJarTask) {
+    inputFile = tasks.gametestJar.archiveFile
+    classpath.from sourceSets.gametest.compileClasspath
+    archiveClassifier = 'gametest'
+    destinationDirectory = layout.buildDirectory.dir('testlibs')
+}
+
+tasks.register('gameTest', net.fabricmc.loom.task.prod.ClientProductionRunTask) {
+    if (project.hasProperty('gameDir')) {
+        // A folder made by the installer. It brings its own mods, only the test itself is added.
+        runDir = file(project.gameDir)
+        mods.setFrom(tasks.remapGametestJar.archiveFile,
+                configurations.productionRuntimeMods.filter { it.name.startsWith('fabric-client-gametest-api') })
+    } else {
+        mods.from tasks.remapGametestJar.archiveFile
+        runDir = layout.projectDirectory.dir('run/prod')
+    }
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    jvmArgs.add '-Xmx4G'
+    // Never connect to the real OBS in tests.
+    jvmArgs.add "-Dbuildclient.obsConfig=${file('build/fake-obs.json')}"
+    jvmArgs.add '-Djavax.net.ssl.trustStoreType=Windows-ROOT'
+    if (project.findProperty('testMode') != 'export') {
+        jvmArgs.add '-Dfabric.client.gametest'
+    } else {
+        programArgs.addAll '--width', '1280', '--height', '720'
+    }
+    jvmArgs.add '-Dfabric.client.gametest.disableNetworkSynchronizer=true'
+    if (project.hasProperty('testMode')) {
+        jvmArgs.add "-Dbuildclient.test=${project.testMode}"
+    }
+}
+
+// ---- the download for players: a modpack with links to all mods, see build/distributions ----
+
+tasks.register('modpack', Zip) {
+    archiveFileName = "BuildClient-${project.version}.mrpack"
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    from 'modpack'
+    into('overrides/mods') { from tasks.remapJar }
+}
