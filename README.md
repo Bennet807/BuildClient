@@ -9,7 +9,7 @@ A client-side Fabric mod for **Minecraft Java 1.21.11**, made for building and f
 One file with everything: Build Client, all the mods it can control, an animated intro and a shader. You do not need to install Fabric or any mod yourself. It gets its own separate game folder, so it does not mix with mods you already have.
 
 1. Install the free [Modrinth App](https://modrinth.com/app) and sign in with the Microsoft account you use for Minecraft Java. [Prism Launcher](https://prismlauncher.org/) works too.
-2. Download `BuildClient-0.1.0.mrpack` from the [Releases page](../../releases).
+2. Download [**BuildClient-0.1.0.mrpack**](https://github.com/Bennet807/BuildClient/raw/main/download/BuildClient-0.1.0.mrpack).
 3. In the Modrinth App, click the **+** on the left, choose **From File**, then **Import from file**, and pick the downloaded file. In Prism Launcher, choose **Add Instance**, then **Import**.
 4. Wait for the downloads (about 130 MB, plus Minecraft itself) and press **Play**.
 5. Join a world and press **Tab**.
@@ -58,7 +58,7 @@ These work without any optional mod: waypoints, chest search, measuring, symmetr
 
 1. **Install Fabric.** Download the [Fabric installer](https://fabricmc.net/use/installer/), run it, choose Minecraft **1.21.11** and click *Install*.
 2. **Open your mods folder.** On Windows, press `Win + R`, enter `%appdata%\.minecraft` and open the `mods` folder. Create it if it does not exist.
-3. **Add Build Client.** Download `buildclient-0.1.0.jar` from the [Releases page](../../releases) and put it in `mods`.
+3. **Add Build Client.** Download [**buildclient-0.1.0.jar**](https://github.com/Bennet807/BuildClient/raw/main/download/buildclient-0.1.0.jar) and put it in `mods`.
 4. **Add Fabric API.** Download the version for 1.21.11 and put it in `mods` too.
 5. **Add the optional mods you want** from the table above. Always choose the *Fabric* file for *1.21.11*.
 6. **Start the game.** Choose the `fabric-loader-1.21.11` profile in the Minecraft launcher and press *Play*.
